@@ -38,9 +38,9 @@ Beyond data analytics, my interests extend to **Data Science, Machine Learning, 
 I work on projects that demonstrate my application of analytical, programming, and engineering skills to practical problems.
 
 - **Data Analytics Portfolio:** [Explore my projects](https://github.com/Wilfzurukeme/data-analytics-portfolio)
-- **Task 1 – Workforce Composition and Absenteeism Analysis:** .
-- **Task 2 – Retail Sales and Staffing Efficiency Analysis:** [Repository link to be added](https://github.com/Wilfzurukeme/mega-supermart-sales-staffing).
-- **Task 3 – Store Performance Analysis (2024–2025):** [Repository link to be added](https://github.com/Wilfzurukeme/mega-supermart-store-performance).
+- **Task 1 – Workforce Composition and Absenteeism Analysis:** [View Repository](https://github.com/Wilfzurukeme/mega-supermart-workforce-analysis)
+- **Task 2 – Retail Sales and Staffing Efficiency Analysis:** [View Repository](https://github.com/Wilfzurukeme/mega-supermart-sales-staffing).
+- **Task 3 – Store Performance Analysis (2024–2025):** [View Repository](https://github.com/Wilfzurukeme/mega-supermart-store-performance).
 
 ### 🤝 Connect With Me
 
